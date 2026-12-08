@@ -42,6 +42,14 @@ Starting with `v0.3.1`, the release workflow publishes both OpenWrt APKs in
 addition to the `release-openwrt-armsr-armv8` and
 `release-openwrt-x86-64` workflow artifacts.
 
+### Community clients
+
+The following third-party projects are maintained independently outside this
+repository and are not officially supported or validated by `wg-quic`:
+
+- **Android**: [`BiDuang/wg-quic-android`](https://github.com/BiDuang/wg-quic-android) —
+  rootless Android `VpnService` client embedding the `wg-quic` Go core via JNI.
+
 ## Choose the right command
 
 The project deliberately has two executables:
