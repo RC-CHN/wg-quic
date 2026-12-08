@@ -37,6 +37,13 @@ WireGuard 的接口和配置模型，但将外层 WireGuard UDP 传输替换为 
 `release-openwrt-armsr-armv8` 和 `release-openwrt-x86-64` CI artifacts 外，
 还会把两个 OpenWrt APK 加入正式 Release。
 
+### 社区客户端
+
+以下第三方项目由社区独立维护，不由 `wg-quic` 上游官方支持或验证：
+
+- **Android**：[`BiDuang/wg-quic-android`](https://github.com/BiDuang/wg-quic-android) —
+  基于 Android `VpnService`（免 Root）并通过 JNI 嵌入 `wg-quic` Go 内核的安卓客户端。
+
 ## 应该使用哪个命令
 
 项目有两个职责明确的可执行程序：
